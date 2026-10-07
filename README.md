@@ -267,6 +267,7 @@ This project is being developed incrementally as a personal embedded-systems pro
 ## Author
 
 **Prateek Dalin**  
+Electronics & Electrical Engineering Department
 IIT Kharagpur
 
 ## License
